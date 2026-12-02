@@ -93,7 +93,7 @@ const sankar = {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sankar-mohanty/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/sankar-mohanty/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
 <a href="https://x.com/Sankar_019"><img src="https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=7dd3fc" alt="X"/></a>
 <a href="https://www.instagram.com/iam.sankar_?cnvx=bnZsdXA2OXd0b2wz"><img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=7dd3fc" alt="Instagram"/></a>
 <a href="mailto:sankarmohanty019@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Email"/></a>
